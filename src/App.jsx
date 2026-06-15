@@ -10,7 +10,7 @@ import Blogs from './components/blogs/blogs';
 import Services from './components/services/services';
 
 function App() {
-
+// changes have been made from ali's branch
   return (
     <>
     <Navbar/>
