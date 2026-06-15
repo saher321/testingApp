@@ -1,0 +1,9 @@
+.main{
+    margin-top: 200px;
+    line-height: 30px;
+}
+.btn{
+    background-color: yellowgreen;
+     border: none; 
+     padding: 10px;
+}
